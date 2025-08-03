@@ -1,0 +1,67 @@
+JOHN DOE
+Senior Software Engineer & Tech Lead
+john.doe@email.com | linkedin.com/in/johndoe | github.com/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 8+ years in full-stack development, cloud architecture, and team leadership. Specialized in building scalable applications using modern technologies. Led cross-functional teams of 15+ developers and delivered projects worth $2M+ in annual revenue.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, TypeScript, Java, Go
+Cloud Platforms: AWS (Solutions Architect), Azure, Google Cloud Platform
+Databases: PostgreSQL, MongoDB, Redis, DynamoDB
+Frameworks: React, Node.js, Django, FastAPI, Spring Boot
+DevOps: Docker, Kubernetes, CI/CD, Terraform
+AI/ML: TensorFlow, PyTorch, scikit-learn, LangChain
+Tools: Git, Jira, Confluence, Slack, Figma
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer & Tech Lead
+TechCorp Inc. | 2022 - Present
+• Led development of AI-powered supply chain optimization platform, resulting in 30% reduction in delivery times and 25% cost savings
+• Managed team of 12 developers across 3 countries, improving team velocity by 40% through agile methodologies
+• Architected microservices-based system handling 10M+ daily requests with 99.9% uptime
+• Implemented data science pipeline processing 5TB+ of customer behavior data monthly
+• Mentored 8 junior developers, with 6 receiving promotions within 18 months
+
+Full-Stack Developer
+StartupXYZ | 2020 - 2022
+• Built customer-facing web application serving 100K+ users, improving conversion rates by 35%
+• Developed RESTful APIs and GraphQL endpoints for mobile and web applications
+• Implemented real-time analytics dashboard using WebSocket connections and Redis
+• Collaborated with UX/UI team to improve user experience, resulting in 50% reduction in support tickets
+
+Software Developer
+Enterprise Solutions Ltd. | 2018 - 2020
+• Developed enterprise-grade applications using Java Spring Boot and React
+• Integrated third-party APIs and payment gateways for e-commerce platform
+• Implemented automated testing suite achieving 90% code coverage
+• Participated in code reviews and technical architecture discussions
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology | 2014 - 2018
+• GPA: 3.8/4.0
+• Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering
+• Senior Project: Real-time traffic prediction system using machine learning
+
+CERTIFICATIONS
+• AWS Solutions Architect Associate (2023)
+• Google Cloud Professional Developer (2022)
+• Certified Scrum Master (2021)
+
+PROJECTS & ACHIEVEMENTS
+• Led successful migration of legacy system to cloud-native architecture, reducing infrastructure costs by 60%
+• Developed open-source library for data processing with 500+ GitHub stars
+• Speaker at 3 tech conferences on topics of cloud architecture and team leadership
+• Published 5 technical articles on Medium with 50K+ total reads
+
+LANGUAGES
+• English (Native)
+• Spanish (Conversational)
+
+INTERESTS
+• Open source contribution
+• Technical writing and speaking
+• Machine learning and AI
+• Team building and mentorship 
